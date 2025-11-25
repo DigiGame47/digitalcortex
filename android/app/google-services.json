@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "72517856030",
+    "project_id": "digitalcortex",
+    "storage_bucket": "digitalcortex.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:72517856030:android:938fca36a2c5dea1dff70f",
+        "android_client_info": {
+          "package_name": "com.example.digitalcortrex"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "72517856030-vgcehf7nc4lo9sjlp35f5fe3j1j2kbss.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABTrXD5iKG6f6-66lq5jxrdrHkL0d8v9I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "72517856030-vgcehf7nc4lo9sjlp35f5fe3j1j2kbss.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
